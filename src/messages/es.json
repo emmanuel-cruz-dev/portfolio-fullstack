@@ -88,11 +88,29 @@
       "title": "Proyectos",
       "description": "Mis proyectos"
     },
+    "pageHeader": {
+      "eyebrow": "Ideas en acción",
+      "title": "Construyendo",
+      "titleAccent": "soluciones digitales",
+      "description": "Proyectos donde exploro tecnologías, resuelvo desafíos y construyo aplicaciones web combinando frontend y backend."
+    },
     "card": {
       "github": "Ver código fuente",
       "demo": "Ver demo online",
       "viewDetails": "Ver detalles"
     },
+    "sidebar": {
+      "title": "Filtros",
+      "searchPlaceholder": "Buscar por nombre o descripción",
+      "typeLabel": "Tipo de proyecto",
+      "areaLabel": "Área de desarrollo",
+      "featuredLabel": "Solo destacados",
+      "allTypes": "Todos los tipos",
+      "allAreas": "Todas las áreas",
+      "clearFilters": "Limpiar filtros",
+      "filterButton": "Filtros"
+    },
+    "empty": "No se encontraron resultados con los filtros aplicados.",
     "details": {
       "goToProjects": "Ir a proyectos",
       "featured": "Destacado",
@@ -121,6 +139,11 @@
         "description": "Si tenías interés en algún desarrollo en particular, hablemos y te cuento más al respecto.",
         "button": "Hablemos"
       }
+    },
+    "error": {
+      "title": "Algo salió mal",
+      "description": "Ocurrió un error al obtener los proyectos.",
+      "retry": "Intentar nuevamente"
     }
   },
   "education": {

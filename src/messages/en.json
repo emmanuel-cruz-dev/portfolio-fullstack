@@ -88,10 +88,27 @@
       "title": "Projects",
       "description": "My projects"
     },
+    "pageHeader": {
+      "eyebrow": "Ideas in action",
+      "title": "Building",
+      "titleAccent": "digital solutions",
+      "description": "Projects where I explore technologies, solve challenges, and build web applications by combining frontend and backend."
+    },
     "card": {
       "github": "View source code",
       "demo": "View live demo",
       "viewDetails": "View details"
+    },
+    "sidebar": {
+      "title": "Filters",
+      "searchPlaceholder": "Search by name or description",
+      "typeLabel": "Project type",
+      "areaLabel": "Development area",
+      "featuredLabel": "Featured only",
+      "allTypes": "All types",
+      "allAreas": "All areas",
+      "clearFilters": "Clear filters",
+      "filterButton": "Filters"
     },
     "details": {
       "goToProjects": "Go to projects",
@@ -121,6 +138,12 @@
         "description": "If you have a particular type of development in mind, let's talk and I'll tell you more about it.",
         "button": "Let's talk"
       }
+    },
+    "empty": "No results found with the applied filters.",
+    "error": {
+      "title": "Something went wrong",
+      "description": "An error occurred while retrieving projects.",
+      "retry": "Try again"
     }
   },
   "education": {
@@ -144,8 +167,8 @@
     "sidebar": {
       "title": "Filters",
       "searchPlaceholder": "Search by name or description",
-      "typeLabel": "Education Type",
-      "areaLabel": "Specialization Area",
+      "typeLabel": "Education type",
+      "areaLabel": "Specialization area",
       "featuredLabel": "Featured only",
       "allTypes": "All types",
       "allAreas": "All areas",
