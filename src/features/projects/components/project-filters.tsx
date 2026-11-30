@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Filter, RotateCcw, GraduationCap, Layers } from "lucide-react";
+import { Filter, RotateCcw, Layers } from "lucide-react";
 
 import {
   Button,
@@ -16,7 +16,7 @@ import {
 } from "@/components";
 import { ProjectSearch } from "./project-search";
 import { FilterBadgeList } from "@/shared";
-import { AREAS, TYPES } from "../constants";
+import { AREAS } from "../constants";
 import { useEnumLabels, useSearchFilters } from "@/shared/hooks";
 
 export function ProjectFilters() {
@@ -25,7 +25,7 @@ export function ProjectFilters() {
 
   const {
     currentSearch,
-    currentType,
+    // currentType,
     currentArea,
     currentFeatured,
     hasActiveFilters,
@@ -67,7 +67,6 @@ export function ProjectFilters() {
         isPending={isPending}
         onSearch={(term) => updateFilter("q", term)}
       />
-
       <div className="flex items-center gap-2">
         <Switch
           id="featured-switch"
@@ -85,9 +84,12 @@ export function ProjectFilters() {
         </Label>
       </div>
 
-      <div className="space-y-3">
+      {/* TODO: Uncomment this filter when the portfolio includes
+      projects from multiple types (personal, freelance,
+      collaborative, open source, etc.). */}
+      {/* <div className="space-y-3">
         <p className="flex items-center gap-1.5 text-xs font-semibold text-foreground uppercase tracking-wider">
-          <GraduationCap className="h-3.5 w-3.5 text-brand-accent" />
+          <FolderOpen className="h-3.5 w-3.5 text-brand-accent" />
           {t("sidebar.typeLabel")}
         </p>
 
@@ -98,8 +100,7 @@ export function ProjectFilters() {
           allLabel={t("sidebar.allTypes")}
           format={labels.type}
         />
-      </div>
-
+      </div> */}
       <div className="space-y-3">
         <p className="flex items-center gap-1.5 text-xs font-semibold text-foreground uppercase tracking-wider">
           <Layers className="h-3.5 w-3.5 text-cyan-400" />
