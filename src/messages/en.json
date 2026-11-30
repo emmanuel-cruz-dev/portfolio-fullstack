@@ -124,9 +124,9 @@
       "period": "Period",
       "present": "Present",
       "cta": {
-        "title": "Let's build something similar for your team",
-        "description": "I design and develop scalable solutions tailored to your technical needs.",
-        "button": "Let's discuss your idea"
+        "title": "From a good idea to a real solution",
+        "description": "I design and develop web applications that combine great user experiences with robust, scalable technical solutions.",
+        "button": "Let's talk about your idea"
       }
     },
     "notFound": {
