@@ -41,10 +41,10 @@
     },
     "aboutSection": {
       "title": "About me",
-      "subtitle": "Transforming requirements into complete software solutions",
+      "subtitle": "Transforming requirements into complete software solutions.",
       "aboutCard": {
         "heading": "Fullstack Developer",
-        "bio1": "I am currently in the third term of the <strong>Higher Technical Program in Software Development</strong>, while continuing to deepen my knowledge of full-stack development and software architecture.",
+        "bio1": "I am currently in my second year of the <strong>Higher Technical Program in Software Development</strong>, while continuing to deepen my knowledge of full-stack development and software architecture.",
         "bio2": "I specialize in building modern interfaces and <accent>scalable REST APIs</accent>, applying clean architecture and development best practices. I have experience collaborating in Agile teams (<strong>Scrum/Kanban</strong>) and participating in the entire software development lifecycle—from requirements analysis and relational database management to maintenance, code reviews, and technical documentation.",
         "stackTitle": "Core stack: ",
         "stackItems": "React · Angular · Next.js · TypeScript · Node.js · Express · NestJS · Java · Spring Boot · PostgreSQL · MySQL · MongoDB",
@@ -57,7 +57,7 @@
     },
     "featuredEducation": {
       "title": "Featured Training",
-      "subtitle": "A selection of my most relevant certifications, bootcamps, and courses in software development",
+      "subtitle": "A selection of my most relevant certifications, bootcamps, and courses in software development.",
       "actionLabel": "View all education"
     },
     "featuredExperience": {
@@ -67,12 +67,12 @@
     },
     "featuredProjects": {
       "title": "Personal projects",
-      "subtitle": "Projects I've developed to learn, experiment, and create solutions",
+      "subtitle": "Projects I've developed to learn, experiment, and create solutions.",
       "actionLabel": "View all projects"
     },
     "skillsSection": {
       "title": "Stack Technology",
-      "subtitle": "Technologies and tools I use to take projects to the next level",
+      "subtitle": "Technologies and tools I use to take projects to the next level.",
       "categories": {
         "frontend": "Frontend",
         "backend": "Backend",
@@ -92,7 +92,7 @@
       "eyebrow": "Ideas in action",
       "title": "Building",
       "titleAccent": "digital solutions",
-      "description": "Projects where I explore technologies, solve challenges, and build web applications by combining frontend and backend."
+      "description": "Projects in which I explore technologies, solve challenges, and build web applications by integrating interfaces, business logic, and databases."
     },
     "card": {
       "github": "View source code",
@@ -191,7 +191,7 @@
       "eyebrow": "Collaboration & development",
       "title": "Project",
       "titleAccent": "experience",
-      "description": "Roles, collaborations, and projects that have fueled my professional growth and strengthened my technical skills."
+      "description": "Experiences, collaborations, and challenges that fueled my professional growth and strengthened my technical and teamwork skills."
     },
     "experienceCard": {
       "present": "Present",
@@ -251,9 +251,9 @@
     },
     "sectionHeader": {
       "eyebrow": "Connect",
-      "title": "Transforming ideas into",
-      "titleAccent": "web applications",
-      "description": "Let's talk about your project and how we can build a modern, fast, and functional solution."
+      "title": "Les't talk about",
+      "titleAccent": "your next project",
+      "description": "If you have an idea, a proposal, or simply want to chat, write to me. Send me a message and let’s get in touch."
     },
     "contactInformation": {
       "title": "Get in touch",
@@ -343,7 +343,7 @@
       "experience": "Experience",
       "education": "Education",
       "contact": "Contact",
-      "description": "Full Stack Developer with a focus on frontend development and modern user interface architectures.",
+      "description": "Full Stack developer focused on creating comprehensive digital solutions, combining front-end and back-end technologies with development best practices.",
       "title1": "Navigation",
       "spinningText": "collaboration • creation • impact •",
       "copyright": "© 2026 Emmanuel Cruz · Buenos Aires, Argentina"
@@ -370,7 +370,7 @@
       "badge": "Let's work together",
       "title": "Have a project in mind?",
       "description": "I'm available for freelance, full-time roles, or collaborative projects.",
-      "button": "Get in touch"
+      "button": "Send me a message"
     },
     "components": {
       "pagination": {
