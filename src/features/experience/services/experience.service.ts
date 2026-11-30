@@ -165,6 +165,36 @@ export async function getFilteredExperience(
 
   if (error) {
     console.error("[getFilteredExperience] Supabase error:", error.message);
+
+    if (error.code === "PGRST103") {
+      let countQuery = supabase
+        .from("experience")
+        .select("*", { count: "exact", head: true })
+        .eq("is_active", true);
+
+      if (filters.type) countQuery = countQuery.eq("type", filters.type);
+      if (filters.area)
+        countQuery = countQuery.contains("areas", [filters.area]);
+      if (filters.featured) countQuery = countQuery.eq("featured", true);
+      if (normalizedSearch) {
+        const term = `%${escapeIlike(normalizedSearch)}%`;
+        countQuery = countQuery.or(
+          `project_name.ilike.${term},description->>es.ilike.${term},description->>en.ilike.${term}`
+        );
+      }
+
+      const { count: fallbackCount } = await countQuery;
+      const fallbackTotal = fallbackCount ?? 0;
+      const fallbackTotalPages = Math.ceil(fallbackTotal / PAGE_SIZE);
+
+      return {
+        data: [],
+        total: fallbackTotal,
+        totalPages: fallbackTotalPages,
+        currentPage: page,
+      };
+    }
+
     return { data: [], total: 0, totalPages: 0, currentPage: page };
   }
 
