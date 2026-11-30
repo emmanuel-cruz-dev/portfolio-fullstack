@@ -48,14 +48,14 @@ async function ProjectPage({
       ? parseInt(rawSearchParams.page, 10)
       : 1;
 
-  const page = Number.isNaN(parsedPage) || parsedPage < 1 ? 1 : parsedPage;
+  const page = isNaN(parsedPage) || parsedPage < 1 ? 1 : parsedPage;
 
   const { data, totalPages } = await getFilteredProject(locale as Locale, {
     type,
     area,
     featured,
     search,
-    page: isNaN(parsedPage) ? 1 : parsedPage,
+    page,
   });
 
   if (totalPages > 0 && page > totalPages) {
@@ -63,11 +63,11 @@ async function ProjectPage({
       href: {
         pathname: "/projects",
         query: {
+          page: totalPages,
           ...(search && { q: search }),
           ...(type && { type }),
           ...(area && { area }),
           ...(featured && { featured: "true" }),
-          page: totalPages,
         },
       },
       locale,
