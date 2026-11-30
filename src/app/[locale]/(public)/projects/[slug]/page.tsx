@@ -72,6 +72,7 @@ async function ProjectContent({ params }: ProjectPageProps) {
   return (
     <main className="section-gradient-c">
       <ProjectDetails project={project} />
+      <CtaSection translationKey="projects.details.cta" />
     </main>
   );
 }
