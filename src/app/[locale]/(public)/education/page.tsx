@@ -1,5 +1,6 @@
 import { setRequestLocale } from "next-intl/server";
 
+import { redirect } from "@/i18n/navigation";
 import { EducationGrid } from "@/features/education";
 import { getFilteredEducation } from "@/features/education/services";
 import { getPageMetadata } from "@/lib";
@@ -47,13 +48,31 @@ export default async function EducationPage({
       ? parseInt(rawSearchParams.page, 10)
       : 1;
 
+  const page = isNaN(parsedPage) || parsedPage < 1 ? 1 : parsedPage;
+
   const { data, totalPages } = await getFilteredEducation(locale as Locale, {
     type,
     area,
     featured,
     search,
-    page: isNaN(parsedPage) ? 1 : parsedPage,
+    page,
   });
+
+  if (totalPages > 0 && page > totalPages) {
+    redirect({
+      href: {
+        pathname: "/education",
+        query: {
+          page: totalPages,
+          ...(search && { q: search }),
+          ...(type && { type }),
+          ...(area && { area }),
+          ...(featured && { featured: "true" }),
+        },
+      },
+      locale,
+    });
+  }
 
   return <EducationGrid education={data} totalPages={totalPages} />;
 }
