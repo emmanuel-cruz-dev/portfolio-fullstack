@@ -36,15 +36,15 @@
       "title": "Hola! Soy Emmanuel",
       "subtitle": "Desarrollador Fullstack",
       "description": "Especializado en la creación de aplicaciones web modernas y de alto rendimiento. Creo productos digitales escalables con interfaces responsivas, arquitectura limpia y sistemas backend listos para producción.",
-      "actionLabelPrimary": "Contactame",
+      "actionLabelPrimary": "Hablemos",
       "actionLabelSecondary": "Ver experiencia"
     },
     "aboutSection": {
       "title": "Sobre mí",
-      "subtitle": "Transformando requerimientos en soluciones de software completas",
+      "subtitle": "Transformando requerimientos en soluciones de software completas.",
       "aboutCard": {
         "heading": "Desarrollador Fullstack",
-        "bio1": "Actualmente estoy cursando el tercer cuatrimestre de la <strong>Tecnicatura Superior en Desarrollo de Software</strong>, mientras continúo profundizando mis conocimientos en desarrollo fullstack y arquitectura de software.",
+        "bio1": "Actualmente estoy cursando el segundo año de la <strong>Tecnicatura Superior en Desarrollo de Software</strong>, mientras continúo profundizando mis conocimientos en desarrollo fullstack y arquitectura de software.",
         "bio2": "Me especializo en construir interfaces modernas y <accent>APIs REST escalables</accent>, aplicando arquitectura limpia y buenas prácticas de desarrollo. Tengo experiencia colaborando en equipos ágiles (<strong>Scrum/Kanban</strong>) y participando en todo el ciclo de vida del software: desde el análisis de requerimientos y gestión de bases de datos relacionales, hasta el mantenimiento, revisiones de código y documentación técnica.",
         "stackTitle": "Stack principal: ",
         "stackItems": "React · Angular · Next.js · TypeScript · Node.js · Express · NestJS · Java · Spring Boot · PostgreSQL · MySQL · MongoDB",
@@ -67,12 +67,12 @@
     },
     "featuredProjects": {
       "title": "Proyectos personales",
-      "subtitle": "Proyectos que he desarrollado para aprender, experimentar y crear soluciones",
+      "subtitle": "Proyectos que he desarrollado para aprender, experimentar y crear soluciones.",
       "actionLabel": "Ver todos los proyectos"
     },
     "skillsSection": {
       "title": "Stack Tecnológico",
-      "subtitle": "Tecnologías y herramientas que utilizo para llevar proyectos al siguiente nivel",
+      "subtitle": "Tecnologías y herramientas que utilizo para llevar proyectos al siguiente nivel.",
       "categories": {
         "frontend": "Frontend",
         "backend": "Backend",
@@ -92,7 +92,7 @@
       "eyebrow": "Ideas en acción",
       "title": "Construyendo",
       "titleAccent": "soluciones digitales",
-      "description": "Proyectos donde exploro tecnologías, resuelvo desafíos y construyo aplicaciones web combinando frontend y backend."
+      "description": "Proyectos donde exploro tecnologías, resuelvo desafíos y construyo aplicaciones web integrando interfaces, lógica de negocio y bases de datos."
     },
     "card": {
       "github": "Ver código fuente",
@@ -191,7 +191,7 @@
       "eyebrow": "Colaboración y desarrollo",
       "title": "Experiencia",
       "titleAccent": "en proyectos",
-      "description": "Roles, colaboraciones y proyectos que han impulsado mi crecimiento profesional y fortalecido mis habilidades técnicas."
+      "description": "Experiencias, colaboraciones y desafíos que impulsaron mi crecimiento profesional y fortalecieron mis habilidades técnicas y de trabajo en equipo."
     },
     "experienceCard": {
       "present": "Actualidad",
@@ -251,12 +251,12 @@
     },
     "sectionHeader": {
       "eyebrow": "Conectemos",
-      "title": "Transformando ideas en",
-      "titleAccent": "aplicaciones web",
-      "description": "Hablemos sobre tu proyecto y cómo podemos construir una solución moderna, rápida y funcional."
+      "title": "Hablemos de",
+      "titleAccent": "tu próximo proyecto",
+      "description": "Si tenés una idea, una propuesta o simplemente querés conversar, escribime. Mandame un mensaje y pongámonos en contacto."
     },
     "contactInformation": {
-      "title": "Ponte en contacto",
+      "title": "Ponete en contacto",
       "subtitle": "¿Tenés una idea, necesitás mejorar una aplicación existente o desarrollar nuevas funcionalidades? Puedo ayudarte a crear soluciones web modernas, escalables y enfocadas en la experiencia del usuario.",
       "infoItems": {
         "emailLabel": "Email",
@@ -343,7 +343,7 @@
       "experience": "Experiencia",
       "education": "Formación",
       "contact": "Contacto",
-      "description": "Desarrollador Full Stack con enfoque en el desarrollo frontend y arquitecturas de interfaz de usuario modernas.",
+      "description": "Desarrollador Fullstack enfocado en crear soluciones digitales completas, combinando tecnologías frontend y backend con buenas prácticas de desarrollo.",
       "title1": "Navegación",
       "spinningText": "colaboración • creación • impacto •",
       "copyright": "© 2026 Emmanuel Cruz · Buenos Aires, Argentina"
@@ -368,9 +368,9 @@
     },
     "cta": {
       "badge": "Trabajemos juntos",
-      "title": "¿Tienes un proyecto en mente?",
+      "title": "¿Tenés un proyecto en mente?",
       "description": "Estoy disponible para oportunidades freelance, roles a tiempo completo o colaboraciones en proyectos desafiantes.",
-      "button": "Ponte en contacto"
+      "button": "Mandame un mensaje"
     },
     "components": {
       "pagination": {
