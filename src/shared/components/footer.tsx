@@ -45,7 +45,7 @@ export function Footer() {
               </span>
               <span>Emmanuel Cruz</span>
             </Link>
-            <p className="text-sm leading-relaxed text-muted-foreground max-w-xs">
+            <p className="text-sm leading-relaxed text-muted-foreground max-w-104">
               {t("description")}
             </p>
 
