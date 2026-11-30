@@ -183,6 +183,7 @@ export async function getFilteredProject(
       const { count: fallbackCount } = await countQuery;
       const fallbackTotal = fallbackCount ?? 0;
       const fallbackTotalPages = Math.ceil(fallbackTotal / PAGE_SIZE);
+
       return {
         data: [],
         total: fallbackTotal,
