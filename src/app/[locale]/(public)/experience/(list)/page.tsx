@@ -1,5 +1,6 @@
 import { setRequestLocale } from "next-intl/server";
 
+import { redirect } from "@/i18n/navigation";
 import { ExperienceGrid } from "@/features/experience";
 import { getFilteredExperience } from "@/features/experience/services";
 import { getPageMetadata } from "@/lib";
@@ -19,7 +20,7 @@ export async function generateMetadata({
   });
 }
 
-export default async function ExperiencePage({
+async function ExperiencePage({
   params,
   searchParams,
 }: {
@@ -47,13 +48,33 @@ export default async function ExperiencePage({
       ? parseInt(rawSearchParams.page, 10)
       : 1;
 
+  const page = isNaN(parsedPage) || parsedPage < 1 ? 1 : parsedPage;
+
   const { data, totalPages } = await getFilteredExperience(locale as Locale, {
     type,
     area,
     featured,
     search,
-    page: isNaN(parsedPage) ? 1 : parsedPage,
+    page,
   });
+
+  if (totalPages > 0 && page > totalPages) {
+    redirect({
+      href: {
+        pathname: "/experience",
+        query: {
+          page: totalPages,
+          ...(search && { q: search }),
+          ...(type && { type }),
+          ...(area && { area }),
+          ...(featured && { featured: "true" }),
+        },
+      },
+      locale,
+    });
+  }
 
   return <ExperienceGrid experience={data} totalPages={totalPages} />;
 }
+
+export default ExperiencePage;
