@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Filter, RotateCcw, GraduationCap, Layers } from "lucide-react";
+import { Filter, RotateCcw, Briefcase, Layers } from "lucide-react";
 
 import {
   Button,
@@ -87,7 +87,7 @@ export function ExperienceFilters() {
 
       <div className="space-y-3">
         <p className="flex items-center gap-1.5 text-xs font-semibold text-foreground uppercase tracking-wider">
-          <GraduationCap className="h-3.5 w-3.5 text-brand-accent" />
+          <Briefcase className="h-3.5 w-3.5 text-brand-accent" />
           {t("sidebar.typeLabel")}
         </p>
 
