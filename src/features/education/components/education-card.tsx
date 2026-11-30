@@ -24,6 +24,7 @@ import {
 } from "@/shared";
 import { useEnumLabels } from "@/shared/hooks";
 import { formatDateRange } from "@/lib";
+import { BLUR_DATA_URL } from "../constants";
 import { Education } from "../types";
 
 export function EducationCard({ item }: { item: Education }) {
@@ -109,6 +110,8 @@ export function EducationCard({ item }: { item: Education }) {
                   fill
                   sizes="(max-width: 640px) 95vw, 600px"
                   className="object-cover"
+                  placeholder="blur"
+                  blurDataURL={BLUR_DATA_URL}
                   priority={false}
                 />
               </div>
