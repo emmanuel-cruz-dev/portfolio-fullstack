@@ -32,6 +32,7 @@ export type Database = {
           type: Database["public"]["Enums"]["education_type"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           areas?: Database["public"]["Enums"]["education_area"][]
           certificate_img?: string | null
@@ -71,63 +72,76 @@ export type Database = {
       experience: {
         Row: {
           areas: Database["public"]["Enums"]["experience_area"][]
+          challenges: NonNullable<Json>
           company: string
           company_logo: string | null
           company_url: string | null
           created_at: string
           demo_url: string | null
-          description: Json
+          description: NonNullable<Json>
           end_date: string | null
           featured: boolean
           github_url: string | null
+          highlights: NonNullable<Json>
           id: string
           is_active: boolean
           position: string
           project_name: string | null
+          responsibilities: NonNullable<Json>
           slug: string
           start_date: string
+          team_size: number | null
           technologies: string[]
           type: Database["public"]["Enums"]["experience_type"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           areas?: Database["public"]["Enums"]["experience_area"][]
+          challenges?: NonNullable<Json>
           company: string
           company_logo?: string | null
           company_url?: string | null
           created_at?: string
           demo_url?: string | null
-          description?: Json
+          description?: NonNullable<Json>
           end_date?: string | null
           featured?: boolean
           github_url?: string | null
+          highlights?: NonNullable<Json>
           id?: string
           is_active?: boolean
           position: string
           project_name?: string | null
+          responsibilities?: NonNullable<Json>
           slug: string
           start_date: string
+          team_size?: number | null
           technologies?: string[]
           type: Database["public"]["Enums"]["experience_type"]
           updated_at?: string
         }
         Update: {
           areas?: Database["public"]["Enums"]["experience_area"][]
+          challenges?: NonNullable<Json>
           company?: string
           company_logo?: string | null
           company_url?: string | null
           created_at?: string
           demo_url?: string | null
-          description?: Json
+          description?: NonNullable<Json>
           end_date?: string | null
           featured?: boolean
           github_url?: string | null
+          highlights?: NonNullable<Json>
           id?: string
           is_active?: boolean
           position?: string
           project_name?: string | null
+          responsibilities?: NonNullable<Json>
           slug?: string
           start_date?: string
+          team_size?: number | null
           technologies?: string[]
           type?: Database["public"]["Enums"]["experience_type"]
           updated_at?: string
@@ -137,14 +151,14 @@ export type Database = {
       projects: {
         Row: {
           areas: Database["public"]["Enums"]["project_area"][]
-          challenges: Json
+          challenges: NonNullable<Json>
           created_at: string
           demo_url: string | null
-          description: Json
+          description: NonNullable<Json>
           end_date: string | null
           featured: boolean
           github_url: string | null
-          highlights: Json
+          highlights: NonNullable<Json>
           id: string
           images: string[]
           is_active: boolean
@@ -157,16 +171,17 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           areas?: Database["public"]["Enums"]["project_area"][]
-          challenges?: Json
+          challenges?: NonNullable<Json>
           created_at?: string
           demo_url?: string | null
-          description?: Json
+          description?: NonNullable<Json>
           end_date?: string | null
           featured?: boolean
           github_url?: string | null
-          highlights?: Json
+          highlights?: NonNullable<Json>
           id?: string
           images?: string[]
           is_active?: boolean
@@ -181,14 +196,14 @@ export type Database = {
         }
         Update: {
           areas?: Database["public"]["Enums"]["project_area"][]
-          challenges?: Json
+          challenges?: NonNullable<Json>
           created_at?: string
           demo_url?: string | null
-          description?: Json
+          description?: NonNullable<Json>
           end_date?: string | null
           featured?: boolean
           github_url?: string | null
-          highlights?: Json
+          highlights?: NonNullable<Json>
           id?: string
           images?: string[]
           is_active?: boolean
@@ -216,6 +231,7 @@ export type Database = {
           type: Database["public"]["Enums"]["technology_type"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category: Database["public"]["Enums"]["technology_category"]
           created_at?: string
