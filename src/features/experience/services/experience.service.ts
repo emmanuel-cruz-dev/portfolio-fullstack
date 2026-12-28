@@ -14,7 +14,15 @@ function localizeExperience(
 ): Experience {
   return {
     ...experience,
-    description: experience.description[locale] ?? experience.description.es,
+    description:
+      experience.description?.[locale] ?? experience.description?.es ?? "",
+    responsibilities:
+      experience.responsibilities?.[locale] ??
+      experience.responsibilities?.es ??
+      [],
+    highlights:
+      experience.highlights[locale] ?? experience.highlights?.es ?? [],
+    challenges: experience.challenges[locale] ?? experience.challenges.es ?? [],
   };
 }
 
@@ -69,7 +77,7 @@ export async function getExperienceBySlug(
   locale: Locale
 ): Promise<Experience | null> {
   "use cache";
-  cacheLife("hours");
+  cacheLife("minutes");
   cacheTag("experience", "experience-details");
 
   const supabase = createStaticClient();
