@@ -1,12 +1,24 @@
 import type { Tables, TablesInsert, TablesUpdate } from "@/types";
-import type { Translatable } from "@/shared";
+import type { Translatable, TranslatableList } from "@/shared";
 
-export type ExperienceRaw = Tables<"experience"> & {
+export type ExperienceRaw = Omit<
+  Tables<"experience">,
+  "description" | "responsibilities" | "highlights" | "challenges"
+> & {
   description: Translatable;
+  responsibilities: TranslatableList;
+  highlights: TranslatableList;
+  challenges: TranslatableList;
 };
 
-export type Experience = Omit<ExperienceRaw, "description"> & {
+export type Experience = Omit<
+  ExperienceRaw,
+  "description" | "responsibilities" | "highlights" | "challenges"
+> & {
   description: string;
+  responsibilities: string[];
+  highlights: string[];
+  challenges: string[];
 };
 
 export type ExperienceInsert = TablesInsert<"experience">;
