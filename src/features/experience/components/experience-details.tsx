@@ -5,9 +5,13 @@ import { motion } from "motion/react";
 import {
   Building2,
   Calendar,
+  ClipboardList,
   ExternalLink,
   LinkIcon,
+  ListChecks,
   Globe,
+  Puzzle,
+  Users,
   Zap,
 } from "lucide-react";
 
@@ -34,7 +38,30 @@ export function ExperienceDetails({ experience }: { experience: Experience }) {
     ? formatMonthYear(new Date(experience.end_date), locale)
     : t("details.present");
 
-  const hasLinks = Boolean(experience.demo_url || experience.github_url);
+  const hasLinks = Boolean(
+    experience.company_url || experience.demo_url || experience.github_url
+  );
+
+  const detailSections = [
+    {
+      key: "responsibilities",
+      title: t("details.responsibilities"),
+      content: experience.responsibilities,
+      Icon: ClipboardList,
+    },
+    {
+      key: "highlights",
+      title: t("details.highlights"),
+      content: experience.highlights,
+      Icon: ListChecks,
+    },
+    {
+      key: "challenges",
+      title: t("details.challenges"),
+      content: experience.challenges,
+      Icon: Puzzle,
+    },
+  ].filter((section) => section.content.length > 0);
 
   return (
     <article className="max-w-6xl mx-auto py-10 md:py-14 px-4 xl:px-0">
@@ -96,6 +123,28 @@ export function ExperienceDetails({ experience }: { experience: Experience }) {
                 {experience.description}
               </p>
             </section>
+
+            {detailSections.map(({ key, title, content, Icon }) => (
+              <section key={key} className="space-y-4">
+                <h2 className="flex items-center gap-2.5 text-2xl font-bold tracking-tight">
+                  <span className="p-2 rounded-lg bg-brand-accent/10">
+                    <Icon className="h-5 w-5 text-sky-700 dark:text-brand-accent" />
+                  </span>
+                  {title}
+                </h2>
+                <ul className="space-y-3 pl-4">
+                  {content.map((item, idx) => (
+                    <li
+                      key={idx}
+                      className="flex items-start gap-3 text-muted-foreground leading-relaxed"
+                    >
+                      <span className="mt-2.5 h-1.5 w-1.5 rounded-full bg-sky-700 dark:bg-brand-accent shrink-0" />
+                      <p>{item}</p>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
           </div>
 
           <aside className="md:col-span-2 md:sticky md:top-8 lg:col-span-1 rounded-2xl">
@@ -172,6 +221,24 @@ export function ExperienceDetails({ experience }: { experience: Experience }) {
                     variant="outline"
                   />
                 </section>
+
+                {experience.team_size !== null && experience.team_size > 0 && (
+                  <>
+                    <Separator />
+
+                    <section className="space-y-3">
+                      <h3 className="flex items-center gap-2 text-sm font-semibold text-muted-foreground">
+                        <Users className="h-4 w-4 text-brand-accent" />
+                        {t("details.teamSize")}
+                      </h3>
+                      <p className="text-sm text-foreground/80">
+                        {t("details.teamMembers", {
+                          count: experience.team_size,
+                        })}
+                      </p>
+                    </section>
+                  </>
+                )}
 
                 <Separator />
 
