@@ -215,6 +215,9 @@
     "empty": "No se encontraron resultados con los filtros aplicados.",
     "details": {
       "about": "Descripción",
+      "responsibilities": "Responsabilidades",
+      "highlights": "Características",
+      "challenges": "Desafíos",
       "technologies": "Tecnologías",
       "links": "Enlaces",
       "sourceCode": "Código fuente",
@@ -222,6 +225,8 @@
       "viewCompany": "Ver sitio de la empresa",
       "period": "Período",
       "present": "Actualidad",
+      "teamSize": "Equipo",
+      "teamMembers": "{count, plural, one {# persona} other {# personas}}",
       "cta": {
         "title": "¿Buscas un desarrollador para tu equipo?",
         "description": "Cuento con experiencia colaborando bajo metodologías ágiles, integración de código en equipo y entrega de proyectos reales.",

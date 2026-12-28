@@ -215,6 +215,9 @@
     "empty": "No results found with the applied filters.",
     "details": {
       "about": "About",
+      "responsibilities": "Responsibilities",
+      "highlights": "Highlights",
+      "challenges": "Challenges",
       "technologies": "Technologies",
       "links": "Links",
       "sourceCode": "Source code",
@@ -222,6 +225,8 @@
       "viewCompany": "View company website",
       "period": "Period",
       "present": "Present",
+      "teamSize": "Team",
+      "teamMembers": "{count, plural, one {# member} other {# members}}",
       "cta": {
         "title": "Looking for a developer for your team?",
         "description": "I have experience collaborating using agile methodologies, integrating code within a team, and delivering real-world projects.",
