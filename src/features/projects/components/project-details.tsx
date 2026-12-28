@@ -146,7 +146,7 @@ export function ProjectDetails({ project }: { project: Project }) {
                   </span>
                   {t("details.highlights")}
                 </h2>
-                <ul className="space-y-3">
+                <ul className="space-y-3 pl-4">
                   {project.highlights.map((item, idx) => (
                     <li
                       key={idx}
@@ -168,7 +168,7 @@ export function ProjectDetails({ project }: { project: Project }) {
                   </span>
                   {t("details.challenges")}
                 </h2>
-                <ul className="space-y-3">
+                <ul className="space-y-3 pl-4">
                   {project.challenges.map((item, idx) => (
                     <li
                       key={idx}
