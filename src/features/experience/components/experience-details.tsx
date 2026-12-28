@@ -23,6 +23,7 @@ import {
   type Locale,
   staggerContainer,
   staggerItem,
+  DetailsList,
 } from "@/shared";
 import { useEnumLabels } from "@/shared/hooks";
 import { formatMonthYear } from "@/lib";
@@ -125,25 +126,12 @@ export function ExperienceDetails({ experience }: { experience: Experience }) {
             </section>
 
             {detailSections.map(({ key, title, content, Icon }) => (
-              <section key={key} className="space-y-4">
-                <h2 className="flex items-center gap-2.5 text-2xl font-bold tracking-tight">
-                  <span className="p-2 rounded-lg bg-brand-accent/10">
-                    <Icon className="h-5 w-5 text-sky-700 dark:text-brand-accent" />
-                  </span>
-                  {title}
-                </h2>
-                <ul className="space-y-3 pl-4">
-                  {content.map((item, idx) => (
-                    <li
-                      key={idx}
-                      className="flex items-start gap-3 text-muted-foreground leading-relaxed"
-                    >
-                      <span className="mt-2.5 h-1.5 w-1.5 rounded-full bg-sky-700 dark:bg-brand-accent shrink-0" />
-                      <p>{item}</p>
-                    </li>
-                  ))}
-                </ul>
-              </section>
+              <DetailsList
+                key={key}
+                title={title}
+                content={content}
+                Icon={Icon}
+              />
             ))}
           </div>
 
