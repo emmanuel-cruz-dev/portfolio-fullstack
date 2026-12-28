@@ -22,6 +22,7 @@ import {
   type Locale,
   staggerContainer,
   staggerItem,
+  DetailsList,
 } from "@/shared";
 import { useEnumLabels } from "@/shared/hooks";
 import { formatMonthYear } from "@/lib";
@@ -139,47 +140,19 @@ export function ProjectDetails({ project }: { project: Project }) {
             </section>
 
             {project.highlights.length > 0 && (
-              <section className="space-y-4">
-                <h2 className="flex items-center gap-2.5 text-2xl font-bold tracking-tight">
-                  <span className="p-2 rounded-lg bg-brand-accent/10">
-                    <ListChecks className="h-5 w-5 text-sky-700 dark:text-brand-accent" />
-                  </span>
-                  {t("details.highlights")}
-                </h2>
-                <ul className="space-y-3 pl-4">
-                  {project.highlights.map((item, idx) => (
-                    <li
-                      key={idx}
-                      className="flex items-start gap-3 text-muted-foreground leading-relaxed"
-                    >
-                      <span className="mt-2.5 h-1.5 w-1.5 rounded-full bg-sky-700 dark:bg-brand-accent shrink-0" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </section>
+              <DetailsList
+                title={t("details.highlights")}
+                content={project.highlights}
+                Icon={ListChecks}
+              />
             )}
 
             {project.challenges.length > 0 && (
-              <section className="space-y-4">
-                <h2 className="flex items-center gap-2.5 text-2xl font-bold tracking-tight">
-                  <span className="p-2 rounded-lg bg-brand-accent/10">
-                    <Puzzle className="h-5 w-5 text-sky-700 dark:text-brand-accent" />
-                  </span>
-                  {t("details.challenges")}
-                </h2>
-                <ul className="space-y-3 pl-4">
-                  {project.challenges.map((item, idx) => (
-                    <li
-                      key={idx}
-                      className="flex items-start gap-3 text-muted-foreground leading-relaxed"
-                    >
-                      <span className="mt-2.5 h-1.5 w-1.5 rounded-full bg-sky-700 dark:bg-brand-accent shrink-0" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </section>
+              <DetailsList
+                title={t("details.challenges")}
+                content={project.challenges}
+                Icon={Puzzle}
+              />
             )}
           </div>
 
